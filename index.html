@@ -1,0 +1,254 @@
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro de Formación Profesional</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        header {
+            background: linear-gradient(135deg, #0062cc, #0095ff);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .welcome {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .content {
+            padding: 30px;
+        }
+        h2 {
+            color: #0095ff;
+            border-bottom: 2px solid #0095ff;
+            padding-bottom: 10px;
+            margin: 30px 0 20px 0;
+        }
+        .courses-container, .teachers-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .course {
+            background: #f8f9fa;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .course:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+        .course-image {
+            height: 180px;
+            overflow: hidden;
+        }
+        .course-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        .course:hover .course-image img {
+            transform: scale(1.05);
+        }
+        .course-info {
+            padding: 20px;
+        }
+        .course h3, .teacher h3 {
+            color: #0062cc;
+            margin-bottom: 10px;
+        }
+        .teacher {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            border-left: 4px solid #0062cc;
+            display: flex;
+            align-items: center;
+        }
+        .teacher-icon {
+            font-size: 2.5rem;
+            margin-right: 15px;
+            color: #0062cc;
+        }
+        footer {
+            background: #343a40;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        @media (max-width: 768px) {
+            .courses-container, .teachers-container {
+                grid-template-columns: 1fr;
+            }
+            .teacher {
+                flex-direction: column;
+                text-align: center;
+            }
+            .teacher-icon {
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Centro de Formación Profesional</h1>
+            <p class="welcome">Bienvenidos a nuestro centro de excelencia académica. Ofrecemos programas de alta calidad impartidos por profesionales expertos en cada área.</p>
+        </header>
+        
+        <div class="content">
+            <h2>Nuestros Cursos</h2>
+            <div class="courses-container">
+                <div class="course">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Gestión Administración Web">
+                    </div>
+                    <div class="course-info">
+                        <h3>Gestión Administración Web</h3>
+                        <p>Aprende a gestionar y administrar proyectos web de manera eficiente.</p>
+                    </div>
+                </div>
+                
+                <div class="course">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1579033385790-5b6b0a81f4f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Producción Audiovisual">
+                    </div>
+                    <div class="course-info">
+                        <h3>Producción Audiovisual</h3>
+                        <p>Domina las técnicas de producción y postproducción audiovisual.</p>
+                    </div>
+                </div>
+                
+                <div class="course">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Innovación Tecnológica">
+                    </div>
+                    <div class="course-info">
+                        <h3>Innovación Tecnológica</h3>
+                        <p>Desarrolla habilidades para implementar soluciones tecnológicas innovadoras.</p>
+                    </div>
+                </div>
+                
+                <div class="course">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Desarrollo Soluciones Móviles">
+                    </div>
+                    <div class="course-info">
+                        <h3>Desarrollo Soluciones Móviles</h3>
+                        <p>Aprende a crear aplicaciones móviles para iOS y Android.</p>
+                    </div>
+                </div>
+                
+                <div class="course">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Soluciones de Problemas">
+                    </div>
+                    <div class="course-info">
+                        <h3>Soluciones de Problemas</h3>
+                        <p>Desarrolla metodologías para identificar y resolver problemas complejos.</p>
+                    </div>
+                </div>
+                
+                <div class="course">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="E-Commerce">
+                    </div>
+                    <div class="course-info">
+                        <h3>E-Commerce</h3>
+                        <p>Especialízate en el desarrollo y gestión de plataformas de comercio electrónico.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <h2>Nuestros Docentes</h2>
+            <div class="teachers-container">
+                <div class="teacher">
+                    <div class="teacher-icon">👨‍💼</div>
+                    <div>
+                        <h3>Carlos Roberto</h3>
+                        <p>Experto en Gestión y Administración Web con más de 10 años de experiencia.</p>
+                    </div>
+                </div>
+                
+                <div class="teacher">
+                    <div class="teacher-icon">🎬</div>
+                    <div>
+                        <h3>Carlos Silvestre</h3>
+                        <p>Especialista en Producción Audiovisual con amplia experiencia en cine y televisión.</p>
+                    </div>
+                </div>
+                
+                <div class="teacher">
+                    <div class="teacher-icon">🔬</div>
+                    <div>
+                        <h3>Damaris Camavilca</h3>
+                        <p>Pionera en Innovación Tecnológica y transformación digital.</p>
+                    </div>
+                </div>
+                
+                <div class="teacher">
+                    <div class="teacher-icon">📱</div>
+                    <div>
+                        <h3>Jeampiero Atahuaman</h3>
+                        <p>Desarrollador senior de soluciones móviles para múltiples plataformas.</p>
+                    </div>
+                </div>
+                
+                <div class="teacher">
+                    <div class="teacher-icon">💡</div>
+                    <div>
+                        <h3>Beatrix Alvarez</h3>
+                        <p>Especialista en metodologías para la resolución de problemas complejos.</p>
+                    </div>
+                </div>
+                
+                <div class="teacher">
+                    <div class="teacher-icon">🛒</div>
+                    <div>
+                        <h3>Carlos Valentin</h3>
+                        <p>Consultor experto en E-Commerce y estrategias de venta online.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2023 Centro de Formación Profesional - Todos los derechos reservados</p>
+        </footer>
+    </div>
+</body>
+</html>
